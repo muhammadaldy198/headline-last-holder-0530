@@ -6,6 +6,8 @@
 
 A one-line newspaper headline from crypto's last day, written by `main.py` to `/output/entry.txt`.
 
+Competition: https://make.fun/bounty/u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c
+
 ## Run
 
 ```sh
